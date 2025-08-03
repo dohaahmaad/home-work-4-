@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Form and Dropdown</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .form-container {
+      background-color: #ddd;
+      padding: 20px;
+      width: 300px;
+    }
+
+    .form-container label,
+    .form-container input,
+    .form-container select,
+    .form-container button {
+      display: block;
+      width: 100%;
+      margin-bottom: 10px;
+      box-sizing: border-box;
+    }
+
+    input,
+    select {
+      padding: 10px;
+    }
+
+    .form-container button {
+      background-color: green;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+      margin-top: 40px;
+    }
+
+    .dropbtn {
+      background-color: green;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      width: 150px;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #ddd;
+      width: 150px;
+      box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: black;
+      padding: 10px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <label>First Name</label>
+    <input type="text" placeholder="Your name...">
+
+    <label>Last Name</label>
+    <input type="text" placeholder="Your last name...">
+
+    <label>Country</label>
+    <select>
+      <option>Australia</option>
+      <option>Jordan</option>
+      <option>USA</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </div>
+
+  <div class="dropdown">
+    <button class="dropbtn">Dropdown</button>
+    <div class="dropdown-content">
+      <a href="#">Link1</a>
+      <a href="#">Link2</a>
+      <a href="#">Link3</a>
+    </div>
+  </div>
+
+</body>
+</html>
